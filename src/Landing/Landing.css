@@ -1,0 +1,207 @@
+.landing {
+  background-color: white;
+  border-radius: 13px;
+  transition: all 0.6s ease;
+  display: flex;
+  gap: 1em;
+  align-self: center;
+  flex-direction: column;
+  padding: 5%;
+  width: 35vw;
+  box-sizing: border-box;
+}
+p
+{
+  font-size: .7em;
+  color: hsl(0, 66%, 54%);
+  margin: 0;
+}
+form
+{
+  display: flex;
+  flex-direction: column;
+  gap: .5em;
+}
+h1
+{
+  font-size: 1.5em;
+  margin: 0;
+}
+/* Name Field */
+.fullName
+{
+  display: flex;
+  flex-direction: row;
+  gap: .5rem;
+}
+.name
+{
+  gap: .5em;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+#name
+{
+  width: 100%;
+}
+/* ----------------------------------------------------- */
+span {
+  color: hsl(169, 82%, 27%);
+}
+/* query selector */
+input[type="radio"] {
+  border: none;
+  outline: none;
+  margin-top: 0;
+  accent-color: hsl(169, 82%, 27%);
+}
+.radioInput {
+  border: none;
+  outline: solid .1em hsl(186, 15%, 59%);
+  height: 2.5em;
+  border-radius: 10px;
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  place-items: center;
+  transition: .4s linear;
+}
+.radioInput:hover
+{
+  outline: solid .1em hsl(169, 82%, 27%);
+ cursor: pointer;
+}
+.radioInput:focus
+{
+  outline: solid .1em hsl(169, 82%, 27%);
+}
+.query {
+  display: flex;
+  flex-direction: row;
+  gap: .5em;
+  width: 100%;
+  justify-content: space-between;
+  
+}
+.query label
+{
+  cursor: pointer;
+}
+/* General input fields */
+input {
+  color: hsl(187, 24%, 22%);
+  border-radius: 10px;
+  border:none;
+  outline: solid .1em hsl(186, 15%, 59%);
+  padding: .7em;
+  box-sizing: border-box;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: "Karla", sans-serif;
+  transition: 200ms linear;
+}
+input:hover
+{
+outline: solid 0.1em hsl(169, 82%, 27%);
+}
+input:focus
+{
+  outline: solid 0.1em hsl(169, 82%, 27%);
+}
+/* Message area */
+textarea {
+  border-radius: 10px;
+  border: none;
+  outline: solid 0.1em hsl(186, 15%, 59%);
+  resize: none;
+  font-size: 16px;
+  font-weight: 500;
+  box-sizing: border-box;
+  padding: 1em;
+  color: hsl(187, 24%, 22%);
+}
+textarea:hover
+{
+  outline: solid 0.1em hsl(169, 82%, 27%);
+}
+textarea:focus
+{
+  outline: solid 0.1em hsl(169, 82%, 27%);
+}
+/* checkbox style */
+input[type="checkbox"]{
+  cursor: pointer;
+  accent-color: hsl(169, 82%, 27%);
+  border: none;
+  outline: none;
+}
+.consent
+{
+  display: flex;
+  flex-direction: row;
+  gap: .7em;
+  place-items: center;
+}
+.consent label
+{
+  font-size: 14px;
+}
+/* Button style */
+button{
+  background-color: hsl(169, 82%, 27%);
+  color: white;
+  border: none;
+  
+  border-radius: 10px;
+  padding: 1em 2em;
+  font-size: 1em;
+  cursor: pointer;
+  transition: .4s ease;
+}
+button:active
+{
+  border: .1em solid hsl(169, 82%, 27%);
+  background-color: transparent;
+  color: hsl(169, 82%, 27%);
+}
+@media screen and (max-width:910px) {
+  .landing
+  {
+   width: 100%;
+   align-self: center;
+  }
+  label
+  {
+    font-size: 14px;
+  }
+  /* Name input field */
+  .fullName
+  {
+    gap: .5rem;
+    flex-wrap: wrap;
+  }
+  .name
+  {
+    width: 100%;
+  }
+  input{
+    height: 7vw;
+  }
+  input[type="checkbox"]
+  {
+   height: .8em;
+   outline: none;
+  }
+  /* query Selector */
+  .radioInput
+  {
+    padding: 0 .4em;
+    height: 7vw;
+    width: 100%;
+  }
+  .query
+  {
+    flex-wrap: wrap;
+  }
+}
