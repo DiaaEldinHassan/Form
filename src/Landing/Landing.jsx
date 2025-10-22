@@ -187,7 +187,7 @@ function Landing() {
         </button>
       </form>
       <div className="footer">
-        <p style={{color:"black"}}>© Coded By <a style={{color:"red"}} href="https://github.com/DiaaEldinHassan">Diaa Eldin Hassan</a></p>
+        <p style={{color:"black"}}>© Coded By <a style={{color:"red"}} href="https://github.com/DiaaEldinHassan" target="blank">Diaa Eldin Hassan</a></p>
         <p>Privacy Policy</p>
       </div>
     </div>
